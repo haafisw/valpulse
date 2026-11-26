@@ -286,3 +286,7 @@ footer .legal { flex-basis: 100%; color: var(--faint); font-size: 12px; max-widt
 .nw-tracker { padding-bottom: 36px; min-height: 0; }
 .nw-forecast img { border-radius: 0; box-shadow: none; filter: drop-shadow(0 16px 22px rgba(120,20,60,.38)); }
 @media (max-width: 900px) { .nw-tracker img { border-radius: 0; margin-bottom: 4px; } }
+
+/* Apple logo in App Store buttons: sits on the text's optical centre */
+.btn svg { flex: none; margin-top: -2px; }
+.btn-sm svg { margin-top: -1px; }
