@@ -4,28 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ValPulse: Your game account, beautifully organised</title>
-<meta name="description" content="ValPulse is a companion app for players of Riot Games' tactical shooter: your daily shop as mystery boxes, share cards, collection value, battle pass, matches and live lobby — free, with no ads and no data collected.">
+<meta name="description" content="ValPulse is a free iPhone companion for Riot Games' tactical shooter: your daily shop as mystery boxes, share cards, collection value, matches and battle pass.">
+<link rel="canonical" href="https://haafisw.github.io/valpulse/">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#060507" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6834613024">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ValPulse">
+<meta property="og:url" content="https://haafisw.github.io/valpulse/">
 <meta property="og:title" content="ValPulse: Your game account, beautifully organised">
 <meta property="og:description" content="Your daily shop, unboxed. Share cards, collection value, battle pass and matches — free on iPhone.">
-<meta property="og:image" content="https://haafisw.github.io/valpulse/assets/valpulse-film.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F9A2C8%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23E5508F%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2228%22%20fill%3D%22url(%23g)%22/%3E%3Cpath%20d%3D%22M18%2036H31L46%2073L57%2044L63%2056L72%2036H82%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="site.css?v=1.5.0">
+<meta property="og:image" content="https://haafisw.github.io/valpulse/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ValPulse app icon with the headline: Your game account, beautifully organised.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ValPulse: Your game account, beautifully organised">
+<meta name="twitter:description" content="Your daily shop, unboxed. Share cards, collection value, battle pass and matches — free on iPhone.">
+<meta name="twitter:image" content="https://haafisw.github.io/valpulse/assets/og-image.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="site.css?v=1.5.1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ValPulse", "description": "ValPulse is a free iPhone companion for Riot Games' tactical shooter: your daily shop as mystery boxes, share cards, collection value, matches and battle pass.", "operatingSystem": "iOS", "applicationCategory": "UtilitiesApplication", "url": "https://haafisw.github.io/valpulse/", "downloadUrl": "https://apps.apple.com/app/id6834613024", "image": "https://haafisw.github.io/valpulse/assets/og-image.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
 <!-- Shared gradient for every ValPulse mark on the page -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="vpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9a2c8"/><stop offset="1" stop-color="#e5508f"/></linearGradient></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="vpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--accent-light)"/><stop offset="1" style="stop-color:var(--accent-strong)"/></linearGradient></defs></svg>
 <template id="markTpl"><svg viewBox="0 0 100 100" aria-hidden="true"><rect class="tile-bg" width="100" height="100" rx="28" fill="url(#vpg)"/><path class="pulse" pathLength="1" d="M18 36H31L46 73L57 44L63 56L72 36H82" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/></svg></template>
 
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#top"><span class="mark" data-mark style="width:28px;height:28px"></span>ValPulse</a>
-    <nav class="nav-links">
+    <nav class="nav-links" id="navLinks" aria-label="Main">
       <a href="#new">New</a><a href="#film">Film</a><a href="#how">The shop</a><a href="#features">Features</a><a href="#free">Free</a><a href="#support">Support</a>
     </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
     <a class="btn btn-ink btn-sm" href="https://apps.apple.com/app/id6834613024"><svg width="14" height="16" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M13.3 9.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.9-3.1-.8C3.7 4.4 2.2 5.3 1.4 6.8c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4 1.2-.1 1.6-.8 3-.8s1.8.8 3.1.7c1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-4.1zM11 2.6c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3z"/></svg>Get ValPulse</a>
   </div>
 </header>
@@ -38,25 +55,25 @@
     </div>
     <div class="wrap">
       <span class="mark" id="heroMark" data-mark></span>
-      <h1 class="display words" data-words>Your game account, <span class="accent">beautifully</span> organised.</h1>
-      <p class="lede rv" style="--d:.35s">Your daily shop as mystery boxes, share cards that flex your collection, a Home Screen widget, and every match, medal and battle pass week — in one calm app.</p>
-      <div class="cta rv" style="--d:.5s">
+      <h1 class="display hero-title">Your game account, <span class="accent">beautifully</span> organised.</h1>
+      <p class="lede rise" style="--d:.04s">Your daily shop as mystery boxes, share cards that flex your collection, a Home Screen widget, and every match, medal and battle pass week — in one calm app.</p>
+      <div class="cta rise" style="--d:.08s">
         <a class="btn btn-ink" href="https://apps.apple.com/app/id6834613024"><svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M13.3 9.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.9-3.1-.8C3.7 4.4 2.2 5.3 1.4 6.8c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4 1.2-.1 1.6-.8 3-.8s1.8.8 3.1.7c1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-4.1zM11 2.6c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3z"/></svg>Download on the App Store</a>
-        <a class="btn btn-ghost" href="#film">Watch the film <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#film">Watch the film <span class="arr" aria-hidden="true">→</span></a>
       </div>
-      <p class="note rv" style="--d:.6s">Free · No ads · No account data collected · iPhone, iOS 16 and later</p>
+      <p class="note rise" style="--d:.12s">Free · No ads · No account data collected · iPhone, iOS 16 and later</p>
     </div>
 
     <div class="stage" id="stage">
-      <div class="phone p-left sheet" data-par="-0.10" data-img="assets/v13-share.jpg"></div>
-      <div class="phone p-center" data-par="0" data-img="assets/v13-store.jpg"></div>
-      <div class="phone p-right" data-par="-0.10" data-img="assets/v13-profile.jpg"></div>
+      <div class="phone p-left sheet" data-par="-0.10"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-share-640.avif 640w, assets/v13-share.avif 1000w" sizes="308px"><source type="image/webp" srcset="assets/v13-share-640.webp 640w, assets/v13-share.webp 1000w" sizes="308px"><img src="assets/v13-share.jpg" width="1000" height="2173" alt="Share card editor with an estimated collection value card" loading="lazy" decoding="async"></picture><div class="di"></div></div></div>
+      <div class="phone p-center" data-par="0"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-store-640.avif 640w, assets/v13-store.avif 1000w" sizes="308px"><source type="image/webp" srcset="assets/v13-store-640.webp 640w, assets/v13-store.webp 1000w" sizes="308px"><img src="assets/v13-store.jpg" width="1000" height="2173" alt="ValPulse daily shop with four skin offers and the reset countdown" fetchpriority="high" decoding="async"></picture><div class="di"></div></div></div>
+      <div class="phone p-right" data-par="-0.10"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-profile-640.avif 640w, assets/v13-profile.avif 1000w" sizes="308px"><source type="image/webp" srcset="assets/v13-profile-640.webp 640w, assets/v13-profile.webp 1000w" sizes="308px"><img src="assets/v13-profile.jpg" width="1000" height="2173" alt="Profile with the current rank, Platinum 3" loading="lazy" decoding="async"></picture><div class="di"></div></div></div>
       <div class="chip" data-par="-0.22" style="left:calc(50% - 480px);top:470px">
-        <span class="ico pink"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.4 3.2 4.8 6.8 4.8c2 0 3.5 1.1 4.3 2.4h1.8c.8-1.3 2.3-2.4 4.3-2.4 3.6 0 5.7 3.6 4.3 6.9C19.5 16.4 12 21 12 21z"/></svg></span>
+        <span class="ico pink"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.4 3.2 4.8 6.8 4.8c2 0 3.5 1.1 4.3 2.4h1.8c.8-1.3 2.3-2.4 4.3-2.4 3.6 0 5.7 3.6 4.3 6.9C19.5 16.4 12 21 12 21z"/></svg></span>
         <span><b>Wishlist skin in your shop</b><small>Today's Exclusive offer</small></span>
       </div>
       <div class="chip" data-par="-0.30" style="left:calc(50% + 230px);top:300px">
-        <span class="ico pos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l5-5 4 4 7-8"/><path d="M15 7h5v5"/></svg></span>
+        <span class="ico pos"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l5-5 4 4 7-8"/><path d="M15 7h5v5"/></svg></span>
         <span><b>+24 RR · Match MVP</b><small>Competitive on Corrode</small></span>
       </div>
     </div>
@@ -65,10 +82,10 @@
   <!-- Film -->
   <section class="film-sec" id="film">
     <div class="film" id="film-frame">
-      <video id="filmVideo" src="assets/valpulse-film.mp4" poster="assets/valpulse-film.jpg" muted loop playsinline preload="metadata"></video>
-      <button class="sound" id="soundBtn" aria-label="Turn sound on">
-        <svg id="sndOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>
-        <svg id="sndOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>
+      <video id="filmVideo" src="assets/valpulse-film.mp4" poster="assets/valpulse-film.webp" width="1920" height="1080" muted loop playsinline preload="none" aria-label="The ValPulse film, 15 seconds, no dialogue"></video>
+      <button class="sound" id="soundBtn" type="button" aria-label="Turn sound on" aria-pressed="false">
+        <svg id="sndOff" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>
+        <svg id="sndOn" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>
       </button>
     </div>
     <p class="film-cap rv">The ValPulse film · 15 seconds</p>
@@ -82,32 +99,33 @@
         <h2 class="display rv" style="--d:.1s">Your daily shop, <span class="accent">unboxed.</span></h2>
         <p class="lede rv" style="--d:.2s;margin-top:22px">Every offer starts face down, showing only its rarity. Tap — or keep scrolling — and watch each skin reveal itself, with its price, its clip and a heart if it's on your wishlist.</p>
         <div class="count rv" style="--d:.3s">
-          <div><b id="cOpen">0 / 4</b><span>Boxes opened</span></div>
-          <div><b id="cValue">0</b><span>Shop value in VP</span></div>
+          <div><b id="cOpen">4 / 4</b><span>Boxes opened</span></div>
+          <div><b id="cValue">12,650</b><span>Shop value in VP</span></div>
           <div><b id="cReset">21:58:27</b><span>Resets in</span></div>
         </div>
       </div>
       <div class="shop rv" style="--d:.15s">
-        <div class="shop-head"><span>Resets in <b id="hReset">21:58:27</b></span><span class="reveal-all">✦ Reveal all</span></div>
+        <div class="shop-head"><span>Resets in <b id="hReset">21:58:27</b></span><button class="reveal-all" id="revealAll" type="button">✦ Reveal all</button></div>
         <div class="boxes" id="boxes">
-          <div class="box" data-at=".14" data-vp="2175">
-            <div class="face front"><img src="assets/tier-exclusive.png" alt=""><b>Exclusive</b><small>Tap to reveal</small></div>
-            <div class="face back"><img src="assets/skin-lev.png" alt="" loading="lazy"><div><b>VCT26 x LEV Classic</b><small><img src="assets/tier-exclusive.png" alt="" style="width:14px;height:14px">Exclusive · <i>2,175 VP</i></small></div></div>
+          <div class="box open" data-at=".14" data-vp="2175">
+            <div class="face front" aria-hidden="true"><picture><source type="image/avif" srcset="assets/tier-exclusive.avif"><source type="image/webp" srcset="assets/tier-exclusive.webp"><img src="assets/tier-exclusive.png" width="256" height="256" alt="" decoding="async"></picture><b>Exclusive</b><small>Tap to reveal</small></div>
+            <div class="face back"><picture><source type="image/avif" srcset="assets/skin-lev.avif"><source type="image/webp" srcset="assets/skin-lev.webp"><img src="assets/skin-lev.png" width="700" height="470" alt="VCT26 x LEV Classic" loading="lazy" decoding="async"></picture><div><b>VCT26 x LEV Classic</b><small><picture><source type="image/avif" srcset="assets/tier-exclusive.avif"><source type="image/webp" srcset="assets/tier-exclusive.webp"><img src="assets/tier-exclusive.png" width="256" height="256" alt="" style="width:14px;height:14px" loading="lazy" decoding="async"></picture>Exclusive · <i>2,175 VP</i></small></div></div>
           </div>
-          <div class="box sel" data-at=".33" data-vp="1775">
-            <div class="face front"><img src="assets/tier-select.png" alt=""><b>Select</b><small>Tap to reveal</small></div>
-            <div class="face back"><img src="assets/skin-starlit.png" alt="" loading="lazy"><div><b>Starlit Odyssey Ghost</b><small><img src="assets/tier-select.png" alt="" style="width:14px;height:14px">Select · <i>1,775 VP</i></small></div></div>
+          <div class="box sel open" data-at=".33" data-vp="1775">
+            <div class="face front" aria-hidden="true"><picture><source type="image/avif" srcset="assets/tier-select.avif"><source type="image/webp" srcset="assets/tier-select.webp"><img src="assets/tier-select.png" width="256" height="256" alt="" decoding="async"></picture><b>Select</b><small>Tap to reveal</small></div>
+            <div class="face back"><picture><source type="image/avif" srcset="assets/skin-starlit.avif"><source type="image/webp" srcset="assets/skin-starlit.webp"><img src="assets/skin-starlit.png" width="700" height="224" alt="Starlit Odyssey Ghost" loading="lazy" decoding="async"></picture><div><b>Starlit Odyssey Ghost</b><small><picture><source type="image/avif" srcset="assets/tier-select.avif"><source type="image/webp" srcset="assets/tier-select.webp"><img src="assets/tier-select.png" width="256" height="256" alt="" style="width:14px;height:14px" loading="lazy" decoding="async"></picture>Select · <i>1,775 VP</i></small></div></div>
           </div>
-          <div class="box" data-at=".52" data-vp="4350">
-            <div class="face front"><img src="assets/tier-exclusive.png" alt=""><b>Exclusive</b><small>Tap to reveal</small></div>
-            <div class="face back"><img src="assets/skin-prosperity.png" alt="" loading="lazy"><div><b>Prosperity</b><small><img src="assets/tier-exclusive.png" alt="" style="width:14px;height:14px">Exclusive · <i>4,350 VP</i></small></div><span class="wish">♥ Wishlist</span></div>
+          <div class="box open" data-at=".52" data-vp="4350">
+            <div class="face front" aria-hidden="true"><picture><source type="image/avif" srcset="assets/tier-exclusive.avif"><source type="image/webp" srcset="assets/tier-exclusive.webp"><img src="assets/tier-exclusive.png" width="256" height="256" alt="" decoding="async"></picture><b>Exclusive</b><small>Tap to reveal</small></div>
+            <div class="face back"><picture><source type="image/avif" srcset="assets/skin-prosperity.avif"><source type="image/webp" srcset="assets/skin-prosperity.webp"><img src="assets/skin-prosperity.png" width="700" height="257" alt="Prosperity" loading="lazy" decoding="async"></picture><div><b>Prosperity</b><small><picture><source type="image/avif" srcset="assets/tier-exclusive.avif"><source type="image/webp" srcset="assets/tier-exclusive.webp"><img src="assets/tier-exclusive.png" width="256" height="256" alt="" style="width:14px;height:14px" loading="lazy" decoding="async"></picture>Exclusive · <i>4,350 VP</i></small></div><span class="wish">♥ Wishlist</span></div>
           </div>
-          <div class="box" data-at=".71" data-vp="4350">
-            <div class="face front"><img src="assets/tier-exclusive.png" alt=""><b>Exclusive</b><small>Tap to reveal</small></div>
-            <div class="face back"><img src="assets/skin-knife.png" alt="" loading="lazy"><div><b>Reaver Butterfly Knife</b><small><img src="assets/tier-exclusive.png" alt="" style="width:14px;height:14px">Exclusive · <i>4,350 VP</i></small></div></div>
+          <div class="box open" data-at=".71" data-vp="4350">
+            <div class="face front" aria-hidden="true"><picture><source type="image/avif" srcset="assets/tier-exclusive.avif"><source type="image/webp" srcset="assets/tier-exclusive.webp"><img src="assets/tier-exclusive.png" width="256" height="256" alt="" decoding="async"></picture><b>Exclusive</b><small>Tap to reveal</small></div>
+            <div class="face back"><picture><source type="image/avif" srcset="assets/skin-knife.avif"><source type="image/webp" srcset="assets/skin-knife.webp"><img src="assets/skin-knife.png" width="700" height="290" alt="Reaver Butterfly Knife" loading="lazy" decoding="async"></picture><div><b>Reaver Butterfly Knife</b><small><picture><source type="image/avif" srcset="assets/tier-exclusive.avif"><source type="image/webp" srcset="assets/tier-exclusive.webp"><img src="assets/tier-exclusive.png" width="256" height="256" alt="" style="width:14px;height:14px" loading="lazy" decoding="async"></picture>Exclusive · <i>4,350 VP</i></small></div></div>
           </div>
         </div>
         <div class="burst" id="burst"></div>
+        <p class="sr-only" id="shopLive" aria-live="polite"></p>
       </div>
     </div>
   </section>
@@ -123,113 +141,18 @@
       <div class="bento">
         <article class="tile t-2 nw-peek rv">
           <p class="nw-kicker">Match journal</p><h3>Every match adds up.</h3><p>Your win rate, K/D and headshots, plus results by agent and map. Saved on your device only.</p>
-          <div class="nw-phone"><img src="assets/v150-journal.jpg" alt="Match journal with win rate, K/D, average score, headshots and results by agent" loading="lazy"></div>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v150-journal-640.avif 640w, assets/v150-journal.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v150-journal-640.webp 640w, assets/v150-journal.webp 1000w" sizes="284px"><img src="assets/v150-journal.jpg" width="1000" height="2172" alt="Match journal with win rate, K/D, average score, headshots and results by agent" loading="lazy" decoding="async"></picture></div>
         </article>
         <article class="tile t-2 nw-peek rv" style="--d:.08s">
           <p class="nw-kicker">Rank graph</p><h3>Your climb, in one line.</h3><p>Follow your RR on your profile. Tap the line to see a match.</p>
-          <div class="nw-phone"><img src="assets/v150-graph.jpg" alt="Profile with current rank and a rank graph of the last 20 matches" loading="lazy"></div>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v150-graph-640.avif 640w, assets/v150-graph.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v150-graph-640.webp 640w, assets/v150-graph.webp 1000w" sizes="284px"><img src="assets/v150-graph.jpg" width="1000" height="2172" alt="Profile with current rank and a rank graph of the last 20 matches" loading="lazy" decoding="async"></picture></div>
         </article>
         <article class="tile t-2 nw-peek rv" style="--d:.16s">
           <p class="nw-kicker">Act recap</p><h3>Your Act, in one picture.</h3><p>Win rate, best agent, best map and rank on a card that's ready to share.</p>
-          <div class="nw-phone"><img src="assets/v150-recap.jpg" alt="Act recap share card with win rate, best agent, best map and rank" loading="lazy"></div>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v150-recap-640.avif 640w, assets/v150-recap.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v150-recap-640.webp 640w, assets/v150-recap.webp 1000w" sizes="284px"><img src="assets/v150-recap.jpg" width="1000" height="2172" alt="Act recap share card with win rate, best agent, best map and rank" loading="lazy" decoding="async"></picture></div>
         </article>
       </div>
-    </div>
-  </section>
-
-  <!-- New in 1.3.6 -->
-  <section class="sec whats-new" id="new-136">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow rv">New in ValPulse 1.3.6</p>
-        <h2 class="display rv" style="--d:.08s">Smoother, <span class="accent">everywhere.</span></h2>
-        <p class="lede rv" style="--d:.16s">A ripple when you switch themes, a tab bar that folds away while you scroll, and previews that open as a fitted sheet.</p>
-      </div>
-      <div class="bento">
-        <article class="tile t-3 nw-shot rv">
-          <p class="nw-kicker">Theme switch</p><h3>Light to dark, in a ripple.</h3><p>The new look spreads out from the theme you tap. On older iPhones it's a quick, light fade.</p>
-          <img src="assets/v136-ripple.jpg" alt="Theme settings mid-switch, with dark mode spreading across the screen in a circle" loading="lazy">
-        </article>
-        <article class="tile t-3 nw-shot rv" style="--d:.08s">
-          <p class="nw-kicker">Folding tab bar</p><h3>More room to scroll.</h3><p>Scroll down and the tab bar tucks into a small pill. Swipe it to change tabs, tap it to bring the full bar back.</p>
-          <img src="assets/v136-tabbar.jpg" alt="Match history with the tab bar folded into a small Profile pill" loading="lazy">
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec whats-new" id="new-135">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow rv">New in ValPulse 1.3.5</p>
-        <h2 class="display rv" style="--d:.08s">Every round, <span class="accent">remembered.</span></h2>
-        <p class="lede rv" style="--d:.16s">A round-by-round timeline for every match, your best maps and agents, a badge for skins you've seen before and quick actions on a long press.</p>
-      </div>
-      <div class="bento">
-        <article class="tile t-2 nw-peek rv">
-          <p class="nw-kicker">Round by round</p><h3>See how it played out.</h3><p>Every round won or lost, how it ended, your kills and the score of each half.</p>
-          <div class="nw-phone"><img src="assets/v135-rounds.jpg" alt="Match details with a round-by-round timeline and half scores" loading="lazy"></div>
-        </article>
-        <article class="tile t-2 nw-peek rv" style="--d:.08s">
-          <p class="nw-kicker">Seen before</p><h3>Spot the repeats.</h3><p>A small badge shows how many times a skin has been in your shop before.</p>
-          <div class="nw-phone"><img src="assets/v135-store.jpg" alt="Daily shop with seen-before badges on two offers" loading="lazy"></div>
-        </article>
-        <article class="tile t-2 nw-peek rv" style="--d:.16s">
-          <p class="nw-kicker">Quick actions</p><h3>Press and hold.</h3><p>Wishlist, share or copy a skin's name without opening it.</p>
-          <div class="nw-phone"><img src="assets/v135-menu.jpg" alt="Long-press menu on a skin with wishlist, share and copy name" loading="lazy"></div>
-        </article>
-        <article class="tile t-3 nw-shot rv">
-          <p class="nw-kicker">Best maps &amp; agents</p><h3>Know where you shine.</h3><p>Your strongest map and agent from recent matches, right on your profile.</p>
-          <img src="assets/v135-best.jpg?v=2" alt="Best map Lotus and best agent Phoenix cards with win rates" loading="lazy">
-        </article>
-        <article class="tile t-3 nw-shot rv" style="--d:.08s">
-          <p class="nw-kicker">Account switcher</p><h3>Switch in one tap.</h3><p>Up to five Riot accounts in a compact sheet, with a check on the one you're using.</p>
-          <img src="assets/v135-accounts.jpg?v=2" alt="Account switcher sheet with three accounts and a checkmark on the active one" loading="lazy">
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec whats-new" id="new-13">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow rv">New in ValPulse 1.3</p>
-        <h2 class="display rv" style="--d:.08s">Your whole account, <span class="accent">deeper.</span></h2>
-        <p class="lede rv" style="--d:.16s">A Home Screen widget, a week-by-week battle pass, every skin by weapon and six looks for your share cards.</p>
-      </div>
-      <div class="bento">
-        <article class="tile t-6 dark nw-widget rv">
-          <div class="nw-copy"><p class="nw-kicker">Home Screen widget</p><h3>Your shop, one look away.</h3><p>Today's four offers and the reset countdown, right on your Home Screen. In small or medium.</p></div>
-          <img class="nw-widget-img" src="assets/v13-widget-card.png?v=2" alt="ValPulse Home Screen widget showing four shop offers and a reset countdown" loading="lazy">
-        </article>
-        <article class="tile t-4 nw-tracker rv">
-          <p class="nw-kicker">Week tracker</p><h3>Never miss a week.</h3><p>See every week of the Act, catch up on what you missed and preview what's next.</p>
-          <img src="assets/v13-tracker-card.png" alt="Battle pass week tracker with twelve weeks and mission progress" loading="lazy">
-        </article>
-        <article class="tile t-2 pink nw-forecast rv" style="--d:.08s">
-          <p class="nw-kicker">Pass forecast</p><h3>Know when you'll finish.</h3><p>Your pace, your finish date and the XP still on the table.</p>
-          <img src="assets/v13-forecast-card.png" alt="Forecast card: on pace to finish with days to spare" loading="lazy">
-        </article>
-        <article class="tile t-3 nw-peek rv">
-          <p class="nw-kicker">Weapons</p><h3>Every skin, by weapon.</h3><p>Browse them all and preview the ones you don't own yet.</p>
-          <div class="nw-phone"><img src="assets/v13-weapons.jpg" alt="Weapons grid with collection progress" loading="lazy"></div>
-        </article>
-        <article class="tile t-3 nw-peek rv" style="--d:.08s">
-          <p class="nw-kicker">Skin lines</p><h3>Complete every line.</h3><p>Track how close you are to finishing each skin line.</p>
-          <div class="nw-phone"><img src="assets/v13-lines.jpg" alt="Skin lines with owned counts" loading="lazy"></div>
-        </article>
-        <article class="tile t-6 nw-themes rv">
-          <div class="nw-copy"><p class="nw-kicker">Share cards</p><h3>One card, six styles.</h3><p>Dark, Black, Light, Simple, Plain and Colorful, with realistic gun shadows and rarity-colored borders.</p></div>
-          <div class="nw-theme-row">
-            <figure><img src="assets/v13-theme-dark.jpg" alt="Dark share card" loading="lazy"><figcaption>Dark</figcaption></figure>
-            <figure><img src="assets/v13-theme-amoled.jpg" alt="Black share card" loading="lazy"><figcaption>Black</figcaption></figure>
-            <figure><img src="assets/v13-theme-light.jpg" alt="Light share card" loading="lazy"><figcaption>Light</figcaption></figure>
-            <figure><img src="assets/v13-theme-simple.jpg" alt="Simple share card" loading="lazy"><figcaption>Simple</figcaption></figure>
-            <figure><img src="assets/v13-theme-plain.jpg" alt="Plain share card" loading="lazy"><figcaption>Plain</figcaption></figure>
-            <figure><img src="assets/v13-theme-colorful.jpg" alt="Colorful share card" loading="lazy"><figcaption>Colorful</figcaption></figure>
-          </div>
-        </article>
-      </div>
+      <p class="see-all rv"><a class="btn btn-ghost" href="changelog.html">See all updates <span class="arr" aria-hidden="true">→</span></a></p>
     </div>
   </section>
 
@@ -243,42 +166,42 @@
       </div>
       <div class="bento">
         <article class="tile t-4 rv">
-          <span class="ico pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7.5 7.5L12 3l4.5 4.5"/><path d="M5 13v5a2 2 0 002 2h10a2 2 0 002-2v-5"/></svg></span>
+          <span class="ico pink"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7.5 7.5L12 3l4.5 4.5"/><path d="M5 13v5a2 2 0 002 2h10a2 2 0 002-2v-5"/></svg></span>
           <h3>Share cards worth posting.</h3>
           <p>Your collection value, every skin by worth, or your loadout with its buddies — as a clean image in Story, Post, Square or Wide. Six themes, glass or classic, any colour.</p>
-          <div class="cards-stack"><img src="assets/v13-theme-light.jpg" alt="" loading="lazy"><img src="assets/v13-theme-amoled.jpg" alt="ValPulse share card" loading="lazy"></div>
+          <div class="cards-stack"><picture><source type="image/avif" srcset="assets/v13-theme-light.avif"><source type="image/webp" srcset="assets/v13-theme-light.webp"><img src="assets/v13-theme-light.jpg" width="520" height="650" alt="Light share card" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="assets/v13-theme-amoled.avif"><source type="image/webp" srcset="assets/v13-theme-amoled.webp"><img src="assets/v13-theme-amoled.jpg" width="520" height="650" alt="Black share card" loading="lazy" decoding="async"></picture></div>
         </article>
         <article class="tile t-2 pink rv" style="--d:.08s">
-          <span class="ico" style="background:rgba(255,255,255,.22)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5z"/></svg></span>
+          <span class="ico" style="background:rgba(255,255,255,.22)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5z"/></svg></span>
           <h3>Mystery boxes.</h3>
           <p>Try one. Tap the box.</p>
-          <div class="flipdemo" id="flipDemo" role="button" tabindex="0" aria-label="Reveal the mystery box"><div class="in"><div class="f">? Tap to reveal</div><div class="b"><img src="assets/skin-prosperity.png" alt="Prosperity"></div></div></div>
+          <div class="flipdemo" id="flipDemo" role="button" tabindex="0" aria-pressed="false" aria-label="Reveal the mystery box"><div class="in"><div class="f">? Tap to reveal</div><div class="b"><picture><source type="image/avif" srcset="assets/skin-prosperity.avif"><source type="image/webp" srcset="assets/skin-prosperity.webp"><img src="assets/skin-prosperity.png" width="700" height="257" alt="Prosperity" loading="lazy" decoding="async"></picture></div></div></div>
         </article>
         <article class="tile t-3 rv">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="7" height="7" rx="2"/><rect x="14" y="4" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></span>
+          <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="7" height="7" rx="2"/><rect x="14" y="4" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></span>
           <h3>Your collection, valued.</h3>
           <p>Every skin, buddy, spray, card and title — filter by weapon, rarity, owned or locked.</p>
-          <div style="margin-top:28px"><div class="big-num"><span data-count="34075">0</span><span style="font-size:.32em;letter-spacing:0;color:var(--brand);margin-left:.25em">VP</span></div><p style="margin-top:6px">estimated collection value (sample account)</p></div>
+          <div style="margin-top:28px"><div class="big-num"><span data-count="34075">34,075</span><span style="font-size:.32em;letter-spacing:0;color:var(--brand);margin-left:.25em">VP</span></div><p style="margin-top:6px">estimated collection value (sample account)</p></div>
         </article>
         <article class="tile t-3 rv" style="--d:.08s">
-          <span class="ico gold"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg></span>
+          <span class="ico gold"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg></span>
           <h3>Every match, every medal.</h3>
           <p>Scoreboards with MVPs, aces and clutches, party colours and the RR you won or lost.</p>
           <div class="medals"><span class="mvp">♛ Match MVP</span><span class="ace">♠ Ace</span><span class="clutch">◎ Clutch</span><span class="rr">+24 RR</span></div>
         </article>
         <article class="tile t-2 dark rv">
-          <span class="ico" style="background:rgba(255,255,255,.12)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 000 12.8M18.4 5.6a9 9 0 010 12.8M8.5 8.5a5 5 0 000 7M15.5 8.5a5 5 0 010 7"/></svg></span>
+          <span class="ico" style="background:rgba(255,255,255,.12)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 000 12.8M18.4 5.6a9 9 0 010 12.8M8.5 8.5a5 5 0 000 7M15.5 8.5a5 5 0 010 7"/></svg></span>
           <h3>Know your lobby.</h3>
           <p>Both teams, agents and ranks — live from agent select.</p>
-          <div class="shot" style="width:150px;right:-30px;top:200px;transform:rotate(-8deg)"><img src="assets/v13-live.jpg" alt="Live game in ValPulse" loading="lazy"></div>
+          <div class="shot" style="width:150px;right:-30px;top:200px;transform:rotate(-8deg)"><picture><source type="image/avif" srcset="assets/v13-live-640.avif 640w, assets/v13-live.avif 1000w" sizes="150px"><source type="image/webp" srcset="assets/v13-live-640.webp 640w, assets/v13-live.webp 1000w" sizes="150px"><img src="assets/v13-live.jpg" width="1000" height="2173" alt="Live game in ValPulse with both teams, agents and ranks" loading="lazy" decoding="async"></picture></div>
         </article>
         <article class="tile t-4 rv" style="--d:.08s">
-          <span class="ico pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg></span>
+          <span class="ico pink"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg></span>
           <h3>The rest, thought through.</h3>
           <p>Daily checkpoints, shop and weekly mission reminders, new accent colors, Night Market, buddies you can swap in a tap, up to five accounts — in six languages.</p>
           <div style="display:flex;gap:40px;margin-top:26px;flex-wrap:wrap">
-            <div><div class="big-num"><span data-count="5">0</span></div><p>accounts</p></div>
-            <div><div class="big-num"><span data-count="6">0</span></div><p>languages</p></div>
+            <div><div class="big-num"><span data-count="5">5</span></div><p>accounts</p></div>
+            <div><div class="big-num"><span data-count="6">6</span></div><p>languages</p></div>
           </div>
           <div class="langs"><span>English</span><span>Bahasa Indonesia</span><span>Español</span><span>Português</span><span>日本語</span><span>ไทย</span></div>
         </article>
@@ -287,18 +210,18 @@
   </section>
 
   <!-- Gallery -->
-  <section class="sec" style="padding-top:60px;padding-bottom:80px">
-    <div class="wrap"><div class="sec-head" style="margin-bottom:30px"><p class="eyebrow rv">A closer look</p><h2 class="display rv" style="--d:.08s">Made with care.</h2></div></div>
+  <section class="sec gallery" id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap"><div class="sec-head" style="margin-bottom:30px"><p class="eyebrow rv">A closer look</p><h2 class="display rv" id="galleryTitle" style="--d:.08s">Made with care.</h2></div></div>
     <div class="rail" id="rail">
-      <figure class="rv"><div class="phone" data-img="assets/v13-store.jpg"></div><figcaption>Your daily shop, unboxed</figcaption></figure>
-      <figure class="rv" style="--d:.06s"><div class="phone sheet" data-img="assets/v13-share.jpg"></div><figcaption>Share cards</figcaption></figure>
-      <figure class="rv" style="--d:.12s"><div class="phone sheet" data-img="assets/v13-skin.jpg"></div><figcaption>Every level and variant</figcaption></figure>
-      <figure class="rv" style="--d:.18s"><div class="phone" data-img="assets/v13-weapons.jpg"></div><figcaption>Every skin, by weapon</figcaption></figure>
-      <figure class="rv" style="--d:.24s"><div class="phone" data-img="assets/v13-pass.jpg"></div><figcaption>Battle pass at a glance</figcaption></figure>
-      <figure class="rv" style="--d:.26s"><div class="phone" data-img="assets/v13-weeks.jpg"></div><figcaption>Every week of the Act</figcaption></figure>
-      <figure class="rv" style="--d:.28s"><div class="phone" data-img="assets/v13-settings.jpg"></div><figcaption>Make it yours</figcaption></figure>
-      <figure class="rv" style="--d:.30s"><div class="phone sheet" data-img="assets/v13-match.jpg"></div><figcaption>Every match, every medal</figcaption></figure>
-      <figure class="rv" style="--d:.36s"><div class="phone sheet" data-img="assets/v13-buddies.jpg"></div><figcaption>Swap buddies in a tap</figcaption></figure>
+      <figure class="rv"><div class="phone"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-store-640.avif 640w, assets/v13-store.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-store-640.webp 640w, assets/v13-store.webp 1000w" sizes="268px"><img src="assets/v13-store.jpg" width="1000" height="2173" alt="Daily shop with four skin offers" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Your daily shop, unboxed</figcaption></figure>
+      <figure class="rv" style="--d:.06s"><div class="phone sheet"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-share-640.avif 640w, assets/v13-share.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-share-640.webp 640w, assets/v13-share.webp 1000w" sizes="268px"><img src="assets/v13-share.jpg" width="1000" height="2173" alt="Share card editor with size, color and theme options" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Share cards</figcaption></figure>
+      <figure class="rv" style="--d:.12s"><div class="phone sheet"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-skin-640.avif 640w, assets/v13-skin.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-skin-640.webp 640w, assets/v13-skin.webp 1000w" sizes="268px"><img src="assets/v13-skin.jpg" width="1000" height="2173" alt="Forsaken Vandal with its four levels and color variants" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Every level and variant</figcaption></figure>
+      <figure class="rv" style="--d:.18s"><div class="phone"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-weapons-640.avif 640w, assets/v13-weapons.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-weapons-640.webp 640w, assets/v13-weapons.webp 1000w" sizes="268px"><img src="assets/v13-weapons.jpg" width="1000" height="2173" alt="Weapons grid with collection progress for each gun" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Every skin, by weapon</figcaption></figure>
+      <figure class="rv" style="--d:.24s"><div class="phone"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-pass-640.avif 640w, assets/v13-pass.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-pass-640.webp 640w, assets/v13-pass.webp 1000w" sizes="268px"><img src="assets/v13-pass.jpg" width="1000" height="2173" alt="Battle pass with level 37 of 55 and upcoming rewards" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Battle pass at a glance</figcaption></figure>
+      <figure class="rv" style="--d:.26s"><div class="phone"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-weeks-640.avif 640w, assets/v13-weeks.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-weeks-640.webp 640w, assets/v13-weeks.webp 1000w" sizes="268px"><img src="assets/v13-weeks.jpg" width="1000" height="2173" alt="Weekly missions with week 6 of 12 and mission progress" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Every week of the Act</figcaption></figure>
+      <figure class="rv" style="--d:.28s"><div class="phone"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-settings-640.avif 640w, assets/v13-settings.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-settings-640.webp 640w, assets/v13-settings.webp 1000w" sizes="268px"><img src="assets/v13-settings.jpg" width="1000" height="2173" alt="Settings with theme, language and accent color options" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Make it yours</figcaption></figure>
+      <figure class="rv" style="--d:.30s"><div class="phone sheet"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-match-640.avif 640w, assets/v13-match.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-match-640.webp 640w, assets/v13-match.webp 1000w" sizes="268px"><img src="assets/v13-match.jpg" width="1000" height="2173" alt="Match scoreboard on Corrode with a 13 to 9 result" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Every match, every medal</figcaption></figure>
+      <figure class="rv" style="--d:.36s"><div class="phone sheet"><div class="scr"><picture><source type="image/avif" srcset="assets/v13-buddies-640.avif 640w, assets/v13-buddies.avif 1000w" sizes="268px"><source type="image/webp" srcset="assets/v13-buddies-640.webp 640w, assets/v13-buddies.webp 1000w" sizes="268px"><img src="assets/v13-buddies.jpg" width="1000" height="2173" alt="Buddy picker for a Vandal skin" loading="lazy" decoding="async"></picture><div class="di"></div></div></div><figcaption>Swap buddies in a tap</figcaption></figure>
     </div>
   </section>
 
@@ -327,11 +250,11 @@
 
   <!-- Privacy -->
   <section class="privacy-band" id="privacy">
-    <p class="eyebrow rv" style="color:#f9a2c8">Private by design</p>
+    <p class="eyebrow rv">Private by design</p>
     <h2 class="display rv" style="--d:.08s">Your account<br>stays yours.</h2>
     <p class="lede rv" style="--d:.16s">You sign in on Riot's own page, so your password never reaches ValPulse. Your session stays on your iPhone, your account data goes only between you and Riot, and there are no ValPulse servers at all.</p>
     <div class="promises rv" style="--d:.24s"><span>No password stored</span><span>No analytics</span><span>No ads</span><span>Data Not Collected</span></div>
-    <p class="rv" style="--d:.3s;margin-top:34px"><a class="btn btn-ghost" style="color:#f9b8d6" href="privacy.html">Read the Privacy Policy <span class="arr">→</span></a></p>
+    <p class="rv" style="--d:.3s;margin-top:34px"><a class="btn btn-ghost" href="privacy.html">Read the Privacy Policy <span class="arr" aria-hidden="true">→</span></a></p>
   </section>
 
   <!-- Support / FAQ -->
@@ -371,12 +294,12 @@
 <footer>
   <div class="wrap">
     <p>© 2026 ValPulse · Your game account, beautifully organised.</p>
-    <nav><a href="#support">Support</a><a href="privacy.html">Privacy</a><a href="mailto:valpulse.app@gmail.com">Contact</a></nav>
+    <nav aria-label="Footer"><a href="#support">Support</a><a href="changelog.html">Updates</a><a href="privacy.html">Privacy</a><a href="mailto:valpulse.app@gmail.com">Contact</a></nav>
     <p class="legal">ValPulse isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
   </div>
 </footer>
 
-<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="site.js?v=1.5.0"></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="site.js?v=1.5.1" defer></script>
 </body>
 </html>

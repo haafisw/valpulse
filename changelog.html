@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ValPulse updates: everything new, version by version</title>
+<meta name="description" content="Every ValPulse update, newest first: the match journal, rank graph and Act recap, theme ripples, round timelines, the Home Screen widget and more.">
+<link rel="canonical" href="https://haafisw.github.io/valpulse/changelog.html">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#060507" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ValPulse">
+<meta property="og:url" content="https://haafisw.github.io/valpulse/changelog.html">
+<meta property="og:title" content="ValPulse updates">
+<meta property="og:description" content="Every ValPulse update, newest first: the match journal, rank graph and Act recap, theme ripples, round timelines, the Home Screen widget and more.">
+<meta property="og:image" content="https://haafisw.github.io/valpulse/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ValPulse app icon with the headline: Your game account, beautifully organised.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="site.css?v=1.5.1">
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+
+<!-- Shared gradient for every ValPulse mark on the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="vpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--accent-light)"/><stop offset="1" style="stop-color:var(--accent-strong)"/></linearGradient></defs></svg>
+<template id="markTpl"><svg viewBox="0 0 100 100" aria-hidden="true"><rect class="tile-bg" width="100" height="100" rx="28" fill="url(#vpg)"/><path class="pulse" pathLength="1" d="M18 36H31L46 73L57 44L63 56L72 36H82" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/></svg></template>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="mark" data-mark style="width:28px;height:28px"></span>ValPulse</a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="./#new">New</a><a href="./#film">Film</a><a href="./#how">The shop</a><a href="./#features">Features</a><a href="./#free">Free</a><a href="./#support">Support</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+    <a class="btn btn-ink btn-sm" href="https://apps.apple.com/app/id6834613024"><svg width="14" height="16" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M13.3 9.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.9-3.1-.8C3.7 4.4 2.2 5.3 1.4 6.8c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4 1.2-.1 1.6-.8 3-.8s1.8.8 3.1.7c1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-4.1zM11 2.6c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3z"/></svg>Get ValPulse</a>
+  </div>
+</header>
+
+<main id="top" class="changelog">
+  <section class="changelog-hero">
+    <div class="wrap">
+      <p class="eyebrow">Updates</p>
+      <h1 class="display">What's new in <span class="accent">ValPulse.</span></h1>
+      <p class="lede">Every update, newest first.</p>
+    </div>
+  </section>
+
+  <!-- New in 1.5.0 -->
+  <section class="sec whats-new" id="new-150">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow rv">New in ValPulse 1.5.0</p>
+        <h2 class="display rv" style="--d:.08s">See how you're <span class="accent">improving.</span></h2>
+        <p class="lede rv" style="--d:.16s">A journal that grows with every match, your rank as one line and your whole Act in a picture. In a lighter app, with crashes fixed.</p>
+      </div>
+      <div class="bento">
+        <article class="tile t-2 nw-peek rv">
+          <p class="nw-kicker">Match journal</p><h3>Every match adds up.</h3><p>Your win rate, K/D and headshots, plus results by agent and map. Saved on your device only.</p>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v150-journal-640.avif 640w, assets/v150-journal.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v150-journal-640.webp 640w, assets/v150-journal.webp 1000w" sizes="284px"><img src="assets/v150-journal.jpg" width="1000" height="2172" alt="Match journal with win rate, K/D, average score, headshots and results by agent" loading="lazy" decoding="async"></picture></div>
+        </article>
+        <article class="tile t-2 nw-peek rv" style="--d:.08s">
+          <p class="nw-kicker">Rank graph</p><h3>Your climb, in one line.</h3><p>Follow your RR on your profile. Tap the line to see a match.</p>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v150-graph-640.avif 640w, assets/v150-graph.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v150-graph-640.webp 640w, assets/v150-graph.webp 1000w" sizes="284px"><img src="assets/v150-graph.jpg" width="1000" height="2172" alt="Profile with current rank and a rank graph of the last 20 matches" loading="lazy" decoding="async"></picture></div>
+        </article>
+        <article class="tile t-2 nw-peek rv" style="--d:.16s">
+          <p class="nw-kicker">Act recap</p><h3>Your Act, in one picture.</h3><p>Win rate, best agent, best map and rank on a card that's ready to share.</p>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v150-recap-640.avif 640w, assets/v150-recap.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v150-recap-640.webp 640w, assets/v150-recap.webp 1000w" sizes="284px"><img src="assets/v150-recap.jpg" width="1000" height="2172" alt="Act recap share card with win rate, best agent, best map and rank" loading="lazy" decoding="async"></picture></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- New in 1.3.6 -->
+  <section class="sec whats-new" id="new-136">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow rv">New in ValPulse 1.3.6</p>
+        <h2 class="display rv" style="--d:.08s">Smoother, <span class="accent">everywhere.</span></h2>
+        <p class="lede rv" style="--d:.16s">A ripple when you switch themes, a tab bar that folds away while you scroll, and previews that open as a fitted sheet.</p>
+      </div>
+      <div class="bento">
+        <article class="tile t-3 nw-shot rv">
+          <p class="nw-kicker">Theme switch</p><h3>Light to dark, in a ripple.</h3><p>The new look spreads out from the theme you tap. On older iPhones it's a quick, light fade.</p>
+          <picture><source type="image/avif" srcset="assets/v136-ripple.avif"><source type="image/webp" srcset="assets/v136-ripple.webp"><img src="assets/v136-ripple.jpg" width="1000" height="682" alt="Theme settings mid-switch, with dark mode spreading across the screen in a circle" loading="lazy" decoding="async"></picture>
+        </article>
+        <article class="tile t-3 nw-shot rv" style="--d:.08s">
+          <p class="nw-kicker">Folding tab bar</p><h3>More room to scroll.</h3><p>Scroll down and the tab bar tucks into a small pill. Swipe it to change tabs, tap it to bring the full bar back.</p>
+          <picture><source type="image/avif" srcset="assets/v136-tabbar.avif"><source type="image/webp" srcset="assets/v136-tabbar.webp"><img src="assets/v136-tabbar.jpg" width="1000" height="688" alt="Match history with the tab bar folded into a small Profile pill" loading="lazy" decoding="async"></picture>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec whats-new" id="new-135">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow rv">New in ValPulse 1.3.5</p>
+        <h2 class="display rv" style="--d:.08s">Every round, <span class="accent">remembered.</span></h2>
+        <p class="lede rv" style="--d:.16s">A round-by-round timeline for every match, your best maps and agents, a badge for skins you've seen before and quick actions on a long press.</p>
+      </div>
+      <div class="bento">
+        <article class="tile t-2 nw-peek rv">
+          <p class="nw-kicker">Round by round</p><h3>See how it played out.</h3><p>Every round won or lost, how it ended, your kills and the score of each half.</p>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v135-rounds-640.avif 640w, assets/v135-rounds.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v135-rounds-640.webp 640w, assets/v135-rounds.webp 1000w" sizes="284px"><img src="assets/v135-rounds.jpg" width="1000" height="2172" alt="Match details with a round-by-round timeline and half scores" loading="lazy" decoding="async"></picture></div>
+        </article>
+        <article class="tile t-2 nw-peek rv" style="--d:.08s">
+          <p class="nw-kicker">Seen before</p><h3>Spot the repeats.</h3><p>A small badge shows how many times a skin has been in your shop before.</p>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v135-store-640.avif 640w, assets/v135-store.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v135-store-640.webp 640w, assets/v135-store.webp 1000w" sizes="284px"><img src="assets/v135-store.jpg" width="1000" height="2172" alt="Daily shop with seen-before badges on two offers" loading="lazy" decoding="async"></picture></div>
+        </article>
+        <article class="tile t-2 nw-peek rv" style="--d:.16s">
+          <p class="nw-kicker">Quick actions</p><h3>Press and hold.</h3><p>Wishlist, share or copy a skin's name without opening it.</p>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v135-menu-640.avif 640w, assets/v135-menu.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v135-menu-640.webp 640w, assets/v135-menu.webp 1000w" sizes="284px"><img src="assets/v135-menu.jpg" width="1000" height="2172" alt="Long-press menu on a skin with wishlist, share and copy name" loading="lazy" decoding="async"></picture></div>
+        </article>
+        <article class="tile t-3 nw-shot rv">
+          <p class="nw-kicker">Best maps &amp; agents</p><h3>Know where you shine.</h3><p>Your strongest map and agent from recent matches, right on your profile.</p>
+          <picture><source type="image/avif" srcset="assets/v135-best.avif"><source type="image/webp" srcset="assets/v135-best.webp"><img src="assets/v135-best.jpg" width="1000" height="454" alt="Best map Lotus and best agent Phoenix cards with win rates" loading="lazy" decoding="async"></picture>
+        </article>
+        <article class="tile t-3 nw-shot rv" style="--d:.08s">
+          <p class="nw-kicker">Account switcher</p><h3>Switch in one tap.</h3><p>Up to five Riot accounts in a compact sheet, with a check on the one you're using.</p>
+          <picture><source type="image/avif" srcset="assets/v135-accounts.avif"><source type="image/webp" srcset="assets/v135-accounts.webp"><img src="assets/v135-accounts.jpg" width="1000" height="1013" alt="Account switcher sheet with three accounts and a checkmark on the active one" loading="lazy" decoding="async"></picture>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec whats-new" id="new-13">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow rv">New in ValPulse 1.3</p>
+        <h2 class="display rv" style="--d:.08s">Your whole account, <span class="accent">deeper.</span></h2>
+        <p class="lede rv" style="--d:.16s">A Home Screen widget, a week-by-week battle pass, every skin by weapon and six looks for your share cards.</p>
+      </div>
+      <div class="bento">
+        <article class="tile t-6 dark nw-widget rv">
+          <div class="nw-copy"><p class="nw-kicker">Home Screen widget</p><h3>Your shop, one look away.</h3><p>Today's four offers and the reset countdown, right on your Home Screen. In small or medium.</p></div>
+          <picture><source type="image/avif" srcset="assets/v13-widget-card.avif"><source type="image/webp" srcset="assets/v13-widget-card.webp"><img src="assets/v13-widget-card.png" width="1134" height="530" alt="ValPulse Home Screen widget showing four shop offers and a reset countdown" class="nw-widget-img" loading="lazy" decoding="async"></picture>
+        </article>
+        <article class="tile t-4 nw-tracker rv">
+          <p class="nw-kicker">Week tracker</p><h3>Never miss a week.</h3><p>See every week of the Act, catch up on what you missed and preview what's next.</p>
+          <picture><source type="image/avif" srcset="assets/v13-tracker-card.avif"><source type="image/webp" srcset="assets/v13-tracker-card.webp"><img src="assets/v13-tracker-card.png" width="1195" height="936" alt="Battle pass week tracker with twelve weeks and mission progress" loading="lazy" decoding="async"></picture>
+        </article>
+        <article class="tile t-2 pink nw-forecast rv" style="--d:.08s">
+          <p class="nw-kicker">Pass forecast</p><h3>Know when you'll finish.</h3><p>Your pace, your finish date and the XP still on the table.</p>
+          <picture><source type="image/avif" srcset="assets/v13-forecast-card.avif"><source type="image/webp" srcset="assets/v13-forecast-card.webp"><img src="assets/v13-forecast-card.png" width="1195" height="190" alt="Forecast card: on pace to finish with days to spare" loading="lazy" decoding="async"></picture>
+        </article>
+        <article class="tile t-3 nw-peek rv">
+          <p class="nw-kicker">Weapons</p><h3>Every skin, by weapon.</h3><p>Browse them all and preview the ones you don't own yet.</p>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v13-weapons-640.avif 640w, assets/v13-weapons.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v13-weapons-640.webp 640w, assets/v13-weapons.webp 1000w" sizes="284px"><img src="assets/v13-weapons.jpg" width="1000" height="2173" alt="Weapons grid with collection progress" loading="lazy" decoding="async"></picture></div>
+        </article>
+        <article class="tile t-3 nw-peek rv" style="--d:.08s">
+          <p class="nw-kicker">Skin lines</p><h3>Complete every line.</h3><p>Track how close you are to finishing each skin line.</p>
+          <div class="nw-phone"><picture><source type="image/avif" srcset="assets/v13-lines-640.avif 640w, assets/v13-lines.avif 1000w" sizes="284px"><source type="image/webp" srcset="assets/v13-lines-640.webp 640w, assets/v13-lines.webp 1000w" sizes="284px"><img src="assets/v13-lines.jpg" width="1000" height="2173" alt="Skin lines with owned counts" loading="lazy" decoding="async"></picture></div>
+        </article>
+        <article class="tile t-6 nw-themes rv">
+          <div class="nw-copy"><p class="nw-kicker">Share cards</p><h3>One card, six styles.</h3><p>Dark, Black, Light, Simple, Plain and Colorful, with realistic gun shadows and rarity-colored borders.</p></div>
+          <div class="nw-theme-row">
+            <figure><picture><source type="image/avif" srcset="assets/v13-theme-dark.avif"><source type="image/webp" srcset="assets/v13-theme-dark.webp"><img src="assets/v13-theme-dark.jpg" width="520" height="650" alt="Dark share card" loading="lazy" decoding="async"></picture><figcaption>Dark</figcaption></figure>
+            <figure><picture><source type="image/avif" srcset="assets/v13-theme-amoled.avif"><source type="image/webp" srcset="assets/v13-theme-amoled.webp"><img src="assets/v13-theme-amoled.jpg" width="520" height="650" alt="Black share card" loading="lazy" decoding="async"></picture><figcaption>Black</figcaption></figure>
+            <figure><picture><source type="image/avif" srcset="assets/v13-theme-light.avif"><source type="image/webp" srcset="assets/v13-theme-light.webp"><img src="assets/v13-theme-light.jpg" width="520" height="650" alt="Light share card" loading="lazy" decoding="async"></picture><figcaption>Light</figcaption></figure>
+            <figure><picture><source type="image/avif" srcset="assets/v13-theme-simple.avif"><source type="image/webp" srcset="assets/v13-theme-simple.webp"><img src="assets/v13-theme-simple.jpg" width="520" height="650" alt="Simple share card" loading="lazy" decoding="async"></picture><figcaption>Simple</figcaption></figure>
+            <figure><picture><source type="image/avif" srcset="assets/v13-theme-plain.avif"><source type="image/webp" srcset="assets/v13-theme-plain.webp"><img src="assets/v13-theme-plain.jpg" width="520" height="650" alt="Plain share card" loading="lazy" decoding="async"></picture><figcaption>Plain</figcaption></figure>
+            <figure><picture><source type="image/avif" srcset="assets/v13-theme-colorful.avif"><source type="image/webp" srcset="assets/v13-theme-colorful.webp"><img src="assets/v13-theme-colorful.jpg" width="520" height="650" alt="Colorful share card" loading="lazy" decoding="async"></picture><figcaption>Colorful</figcaption></figure>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Final -->
+  <section class="final">
+    <div class="wrap">
+            <h2 class="display">Feel the <span class="accent">pulse.</span></h2>
+      <div class="cta rv" style="--d:.3s;margin-top:40px"><a class="btn btn-ink" href="https://apps.apple.com/app/id6834613024"><svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M13.3 9.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.9-3.1-.8C3.7 4.4 2.2 5.3 1.4 6.8c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4 1.2-.1 1.6-.8 3-.8s1.8.8 3.1.7c1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-4.1zM11 2.6c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3z"/></svg>Download on the App Store</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 ValPulse · Your game account, beautifully organised.</p>
+    <nav aria-label="Footer"><a href="./#support">Support</a><a href="changelog.html">Updates</a><a href="privacy.html">Privacy</a><a href="mailto:valpulse.app@gmail.com">Contact</a></nav>
+    <p class="legal">ValPulse isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  </div>
+</footer>
+
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="site.js?v=1.5.1" defer></script>
+</body>
+</html>
