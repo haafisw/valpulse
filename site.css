@@ -7,11 +7,12 @@
   --accent-gradient: linear-gradient(150deg, var(--accent-light), var(--accent-strong));
   --accent-button: linear-gradient(150deg, #f78dbd, var(--accent-strong));
   --accent-icon: linear-gradient(160deg, var(--accent-2), var(--accent-strong));
+  --accent-text: #b7487a; /* accent for small text on light surfaces, 4.5:1 */
   --accent-night: #4d1d36; --night: #0d0b0f; --night-2: #08070a;
   --glow: rgba(var(--accent-rgb),.20);
   --shadow: 120,40,80;
   /* Neutrals */
-  --ink: #15141a; --ink-2: #3b3a44; --muted: #6c6a76; --faint: #a4a2ad;
+  --ink: #15141a; --ink-2: #3b3a44; --muted: #6c6a76; --faint: #76757d;
   --bg: #ffffff; --surface: #f5f4f7; --card: #ffffff; --line: rgba(0,0,0,.08);
   --pos: #1fa971;
   /* Type, shape, motion */
@@ -22,7 +23,7 @@
   --nav-h: 56px;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --ink:#f3f2f5; --ink-2:#cbc9d1; --muted:#9e9ca7; --faint:#67656f; --bg:#060507; --surface:#100e12; --card:#151318; --line:rgba(255,255,255,.09); --glow: rgba(var(--accent-rgb),.28); --accent:#f57fb3; }
+  :root { --ink:#f3f2f5; --ink-2:#cbc9d1; --muted:#9e9ca7; --faint:#797682; --bg:#060507; --surface:#100e12; --card:#151318; --line:rgba(255,255,255,.09); --glow: rgba(var(--accent-rgb),.28); --accent:#f57fb3; --accent-text: var(--accent); }
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { -webkit-text-size-adjust: 100%; }
@@ -36,7 +37,7 @@ img { display: block; max-width: 100%; height: auto; }
 picture { display: contents; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 .display { font-family: var(--font-display); font-weight: 700; letter-spacing: -.035em; line-height: 1.02; }
-.eyebrow { font-size: 15px; font-weight: 600; color: var(--accent); letter-spacing: -.01em; }
+.eyebrow { font-size: 15px; font-weight: 600; color: var(--accent-text); letter-spacing: -.01em; }
 .lede { color: var(--muted); font-size: clamp(18px, 2vw, 21px); line-height: 1.45; letter-spacing: -.01em; }
 .accent { background: linear-gradient(110deg, var(--accent-2), var(--accent) 55%, var(--accent-deep)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
@@ -52,7 +53,7 @@ picture { display: contents; }
 .btn:active { transform: scale(.97); }
 .btn-ink { background: var(--ink); color: var(--bg); box-shadow: 0 10px 30px -10px rgba(var(--shadow),.45); }
 .btn-pink { background: var(--accent-button); color: #fff; box-shadow: 0 14px 34px -12px rgba(var(--accent-strong-rgb),.65); }
-.btn-ghost { color: var(--accent); padding: 0 6px; }
+.btn-ghost { color: var(--accent-text); padding: 0 6px; }
 .btn-ghost:hover .arr { transform: translateX(4px); }
 .arr { transition: transform .4s var(--ease); display: inline-block; }
 .btn-sm { height: 34px; padding: 0 16px; font-size: 13px; }
@@ -122,7 +123,7 @@ section { position: relative; }
 .shop { border-radius: 30px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 50px 100px -40px rgba(var(--shadow),.35); padding: 18px; position: relative; overflow: hidden; }
 .shop-head { display: flex; justify-content: space-between; align-items: center; padding: 6px 6px 14px; font-size: 13px; color: var(--muted); }
 .shop-head b { color: var(--ink); font-variant-numeric: tabular-nums; }
-.shop-head .reveal-all { padding: 6px 12px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-weight: 600; }
+.shop-head .reveal-all { padding: 6px 12px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent-text); font-weight: 600; }
 .boxes { display: grid; gap: 10px; perspective: 1200px; }
 .box { position: relative; height: 104px; transform-style: preserve-3d; transition: transform 1.1s var(--ease); }
 .box.open { transform: rotateY(180deg); }
@@ -279,7 +280,7 @@ footer .legal { flex-basis: 100%; color: var(--faint); font-size: 12px; max-widt
 
 /* New in 1.3 */
 .whats-new { padding-bottom: 40px; }
-.nw-kicker { font-size: 14px !important; font-weight: 650; color: var(--accent) !important; margin: 0 0 4px; max-width: none !important; }
+.nw-kicker { font-size: 14px !important; font-weight: 650; color: var(--accent-text) !important; margin: 0 0 4px; max-width: none !important; }
 .tile.pink .nw-kicker { color: rgba(255,255,255,.92) !important; }
 .tile.dark .nw-kicker { color: var(--accent-light) !important; }
 .whats-new .tile h3 { margin-top: 8px; }
