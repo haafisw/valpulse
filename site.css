@@ -345,8 +345,19 @@ footer .legal { flex-basis: 100%; color: var(--faint); font-size: 12px; max-widt
 
 .faq summary:focus-visible { outline-offset: -2px; border-radius: 8px; }
 
-/* Nav targets land below the fixed header. */
-section[id], [id="top"] { scroll-margin-top: calc(var(--nav-h) + 16px); }
+/* Nav targets land on the section heading, just below the fixed header
+   (negative margins skip each section's top padding). */
+section[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
+
+.sec[id] { scroll-margin-top: calc(var(--nav-h) + 24px - 150px); }
+
+.film-sec[id] { scroll-margin-top: calc(var(--nav-h) + 24px - 40px); }
+
+@media (max-width: 900px) {
+  .sec[id] { scroll-margin-top: calc(var(--nav-h) + 24px - 100px); }
+
+  .story[id] { scroll-margin-top: calc(var(--nav-h) + 24px - 100px); }
+}
 
 /* Touch targets: at least 44px without changing the look. */
 .btn-sm { position: relative; }
@@ -360,9 +371,13 @@ section[id], [id="top"] { scroll-margin-top: calc(var(--nav-h) + 16px); }
 
 .menu-btn { display: none; width: 44px; height: 44px; margin-left: auto; border: 0; border-radius: 999px; background: transparent; color: var(--ink); place-items: center; cursor: pointer; }
 
-.menu-btn svg { width: 22px; height: 22px; transition: transform .3s var(--ease); }
+.menu-btn svg { width: 22px; height: 22px; }
 
-.nav.menu-open .menu-btn svg { transform: rotate(90deg); }
+.menu-btn path { transition: transform .3s var(--ease); transform-origin: 12px 12px; }
+
+.nav.menu-open .menu-btn .l1 { transform: translateY(4px) rotate(45deg); }
+
+.nav.menu-open .menu-btn .l2 { transform: translateY(-4px) rotate(-45deg); }
 
 @media (max-width: 900px) {
   .js .menu-btn { display: grid; }

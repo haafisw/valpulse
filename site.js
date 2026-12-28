@@ -253,7 +253,9 @@
       const id = a.getAttribute('href'); if (id.length < 2) return;
       const t = $(id); if (!t) return;
       e.preventDefault();
-      lenis.scrollTo(t, { offset: id === '#top' ? 0 : -((nav?.offsetHeight || 56) + 16) });
+      // Land on the section's heading block, not on its top padding (the pinned story is the exception).
+      const anchor = id === '#top' || (t.matches('.story') && pinned()) ? t : (t.querySelector('.sec-head') || t);
+      lenis.scrollTo(anchor, { offset: id === '#top' ? 0 : -((nav?.offsetHeight || 56) + 24) });
       history.replaceState(null, '', id);
     }));
   }
