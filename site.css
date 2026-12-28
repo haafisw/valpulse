@@ -417,4 +417,4 @@ html:not(.js) .shop-head .reveal-all { visibility: hidden; }
 
 .changelog-hero .lede { max-width: 620px; margin: 0 auto; }
 
-.changelog .whats-new:first-of-type { padding-top: 90px; }
+.changelog-hero + .whats-new { padding-top: 90px; }
