@@ -359,6 +359,8 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
   .story[id] { scroll-margin-top: calc(var(--nav-h) + 24px - 100px); }
 }
 
+#free { scroll-margin-top: calc(var(--nav-h) + 24px - 80px); } /* its top padding is 80px */
+
 /* Touch targets: at least 44px without changing the look. */
 .btn-sm { position: relative; }
 
