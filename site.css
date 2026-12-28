@@ -180,10 +180,10 @@ section { position: relative; }
 .flipdemo .b img { width: 120px; }
 .cards-stack { position: absolute; right: 26px; bottom: -40px; width: 260px; height: 300px; }
 .cards-stack img { position: absolute; width: 190px; border-radius: 18px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.45); transition: transform .9s var(--ease); }
-.cards-stack img:nth-child(1) { right: 70px; top: 30px; transform: rotate(-9deg); }
-.cards-stack img:nth-child(2) { right: 0; top: 0; transform: rotate(6deg); }
-.tile:hover .cards-stack img:nth-child(1) { transform: rotate(-13deg) translate(-12px, -8px); }
-.tile:hover .cards-stack img:nth-child(2) { transform: rotate(9deg) translate(8px, -14px); }
+.cards-stack picture:nth-child(1) img { right: 70px; top: 30px; transform: rotate(-9deg); }
+.cards-stack picture:nth-child(2) img { right: 0; top: 0; transform: rotate(6deg); }
+.tile:hover .cards-stack picture:nth-child(1) img { transform: rotate(-13deg) translate(-12px, -8px); }
+.tile:hover .cards-stack picture:nth-child(2) img { transform: rotate(9deg) translate(8px, -14px); }
 
 /* Gallery */
 .gallery { padding: 60px 0 80px; }
