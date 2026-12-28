@@ -420,3 +420,29 @@ html:not(.js) .shop-head .reveal-all { visibility: hidden; }
 .changelog-hero .lede { max-width: 620px; margin: 0 auto; }
 
 .changelog-hero + .whats-new { padding-top: 90px; }
+
+/* Polish pass: steadier numbers, even cards, cleaner line breaks */
+h1, h2, h3 { text-wrap: balance; }
+p, li, figcaption, summary { text-wrap: pretty; }
+.nav.scrolled { background: color-mix(in srgb, var(--bg) 86%, transparent); }
+
+/* The shop value grows from 0 to five digits: keep its column wide enough so the row never shifts. */
+.story .count > div:nth-child(2) b { min-width: 5ch; }
+@media (max-width: 420px) { .story .count { gap: 18px; } .story .count b { font-size: 30px; } }
+
+/* What's new cards: reserve three lines of text so the phones start at the same height side by side. */
+@media (min-width: 901px) { .nw-peek > p:not(.nw-kicker) { min-height: 4.5em; } }
+
+/* Pricing: plan content sits in the middle of its card; check marks line up with the first line. */
+.plan { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.checks li { align-items: flex-start; }
+.checks li::before { margin-top: 2px; }
+
+/* "A closer look" rail: buttons for mouse users, who can't swipe. */
+.rail-nav { display: flex; justify-content: center; gap: 12px; margin-top: -24px; }
+.rail-btn { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; box-shadow: 0 14px 30px -14px rgba(var(--shadow),.3); transition: transform .4s var(--ease), opacity .3s; }
+.rail-btn:hover:not(:disabled) { transform: translateY(-2px); }
+.rail-btn:disabled { opacity: .35; cursor: default; }
+.rail-btn:focus-visible { border-radius: 50%; }
+html:not(.js) .rail-nav { display: none; }
+@media (hover: none) and (pointer: coarse) { .rail-nav { display: none; } }

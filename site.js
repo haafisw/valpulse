@@ -72,6 +72,24 @@
     $$('[data-count]').forEach((el) => countIO.observe(el));
   }
 
+  // "A closer look" rail: previous / next buttons for people without a trackpad or touch screen.
+  const rail = $('#rail');
+  const railBtns = $$('.rail-btn');
+  if (rail && railBtns.length) {
+    const step = () => { const f = rail.querySelector('figure'); return f ? f.getBoundingClientRect().width + 26 : 300; };
+    const sync = () => {
+      const max = rail.scrollWidth - rail.clientWidth - 2;
+      railBtns[0].disabled = rail.scrollLeft <= 2;
+      railBtns[1].disabled = rail.scrollLeft >= max;
+    };
+    railBtns.forEach((b) => b.addEventListener('click', () => {
+      rail.scrollBy({ left: +b.dataset.dir * step(), behavior: reduce ? 'auto' : 'smooth' });
+    }));
+    rail.addEventListener('scroll', sync, { passive: true });
+    addEventListener('resize', sync);
+    sync();
+  }
+
   // Mobile menu: a button that opens the section links.
   const nav = $('#nav'), menuBtn = $('#menuBtn'), navLinks = $('#navLinks');
   if (nav && menuBtn && navLinks) {
